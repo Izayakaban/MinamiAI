@@ -1,0 +1,13 @@
+# API keys and secrets
+.env
+
+# Temporary audio files
+response.mp3
+input.wav
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Token file
+token.txt
